@@ -136,5 +136,5 @@ EVAL gemma nfcorpus 323 queries 3633 docs 42.06029436500012 seconds
 EVAL gemma arguana 1406 queries 8674 docs 69.73462300799997 seconds
 
 STOP
-[colab] Stopping session 'b6-098'...
+[colab] Stopping session 'qwen3-embedding'...
 [colab] Session terminated.

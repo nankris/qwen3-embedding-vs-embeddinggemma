@@ -11,6 +11,6 @@ while True:
  time.sleep(3)
 env=dict(os.environ,PYTHONPATH=str(Path('.deps').resolve()),OMP_NUM_THREADS='2',OPENBLAS_NUM_THREADS='1')
 for script in ['finalize_metadata.py','plot_speed.py','make_writeup.py']:
- subprocess.run(['/workspace/tools/mlenv/bin/python','scripts/'+script],env=env,check=True)
+ subprocess.run(['tools/mlenv/bin/python','scripts/'+script],env=env,check=True)
 Path('results/delivery_ready.json').write_text('{"cpu_and_gpu_artifacts_complete":true}')
 print('FINAL ARTIFACTS READY',flush=True)

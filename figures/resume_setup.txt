@@ -24,7 +24,7 @@ Sat Oct 17 06:57:46 2026
 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
 cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.0 which is incompatible.
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:227 in exec_command                              │
 │                                                                              │
 │   224 │   │   │   )                                                          │
@@ -35,7 +35,7 @@ cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.0 which
 │   229 │   try:                                                               │
 │   230 │   │   is_nb = file and file.endswith(".ipynb")                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:217 in exec_command                              │
 │                                                                              │
 │   214 │   )                                                                  │
@@ -48,7 +48,7 @@ cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.0 which
 │   219 │   │   )                                                              │
 │   220 │   except Exception as e:                                             │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/runtime.py:243 in execute_code                                         │
 │                                                                              │
 │   240 │   │   │   # execute_interactive returns the raw reply message        │
@@ -60,7 +60,7 @@ cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.0 which
 │   245 │   │   │   │   return []                                              │
 │   246 │   │   │   outputs = reply.get("outputs", [])                         │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/client.py:287 in execute                                   │
 │                                                                              │
 │   284 │   │   """                                                            │
@@ -71,7 +71,7 @@ cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 26.0.0 which
 │   289 │   │   │   silent=silent,                                             │
 │   290 │   │   │   store_history=store_history,                               │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/wsclient.py:1073 in execute_interactive                    │
 │                                                                              │
 │   1070 │   │   │   # wait for output and redisplay it                        │
